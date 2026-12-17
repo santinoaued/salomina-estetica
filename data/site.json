@@ -1,0 +1,180 @@
+{
+  "business": {
+    "name": "Salomina",
+    "fullName": "Salomina Estética Integral",
+    "city": "Paraná, Entre Ríos",
+    "address": "Dean J. Álvarez 169",
+    "postalCode": "E3102",
+    "whatsapp": "5493435126550",
+    "whatsappConfirmed": false,
+    "phoneDisplay": "0343 512-6550",
+    "instagram": "https://www.instagram.com/salominaestetica/",
+    "instagramHandle": "@salominaestetica",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Salomina+Dean+J+Alvarez+169+Parana+Entre+Rios",
+    "rating": {
+      "value": 4.7,
+      "count": 233,
+      "fiveStars": 182
+    },
+    "followers": "14,2 mil"
+  },
+  "hours": {
+    "confirmed": false,
+    "short": "Horarios a confirmar",
+    "lines": []
+  },
+  "texts": {
+    "lead": "Medicina estética, depilación definitiva, kinesiología, pilates y más, en un mismo lugar sobre Dean J. Álvarez.",
+    "heroCta": "Pedí tu turno",
+    "servicesTitle": "Lo que hacemos",
+    "servicesLead": "Más de diez tratamientos en un solo lugar. Sumá los que te interesan y te armamos el mensaje para consultar.",
+    "focusTop": "Cada tratamiento",
+    "focusBottom": "empieza con una charla",
+    "proofTitle": "Lo que dicen en Google",
+    "contactTitle": "Armá tu consulta",
+    "contactEmpty": "Todavía no sumaste tratamientos. Podés elegirlos arriba o escribirnos igual.",
+    "contactNote": "Se abre WhatsApp con tu mensaje listo para enviar.",
+    "pricesNote": "Precios y promos, por WhatsApp.",
+    "footerInvite": [
+      "Te esperamos en",
+      "Dean J. Álvarez 169"
+    ],
+    "defaultMessage": "Hola Salomina, quiero consultar por un turno."
+  },
+  "marquee": [
+    "Medicina estética",
+    "Depilación definitiva",
+    "Kinesiología",
+    "Pilates",
+    "Dermatocosmiatría",
+    "Flebología",
+    "Aparatología",
+    "Cabina solar"
+  ],
+  "services": [
+    {
+      "group": "Rostro y piel",
+      "color": "fucsia",
+      "blurb": "Tratamientos médicos y de cabina para el cuidado de la piel, con diagnóstico y seguimiento.",
+      "items": [
+        {
+          "id": "medicina-estetica",
+          "name": "Medicina estética"
+        },
+        {
+          "id": "dermatocosmiatria",
+          "name": "Dermatocosmiatría"
+        },
+        {
+          "id": "cosmetologia",
+          "name": "Cosmetología"
+        }
+      ]
+    },
+    {
+      "group": "Cuerpo",
+      "color": "naranja",
+      "blurb": "Tratamientos corporales a medida, aparatología y depilación definitiva por zonas.",
+      "items": [
+        {
+          "id": "estetica-corporal",
+          "name": "Estética corporal"
+        },
+        {
+          "id": "aparatologia",
+          "name": "Aparatología"
+        },
+        {
+          "id": "depilacion-definitiva",
+          "name": "Depilación definitiva"
+        },
+        {
+          "id": "cabina-solar",
+          "name": "Cabina solar"
+        }
+      ]
+    },
+    {
+      "group": "Salud y movimiento",
+      "color": "verde",
+      "blurb": "Kinesiología, pilates en sala propia y consulta de flebología.",
+      "items": [
+        {
+          "id": "kinesiologia",
+          "name": "Kinesiología"
+        },
+        {
+          "id": "pilates",
+          "name": "Pilates"
+        },
+        {
+          "id": "flebologia",
+          "name": "Flebología"
+        }
+      ]
+    },
+    {
+      "group": "A tu medida",
+      "color": "amarillo",
+      "blurb": "Combinamos lo que necesitás en un plan de tratamientos personalizado.",
+      "items": [
+        {
+          "id": "personalizados",
+          "name": "Tratamientos personalizados"
+        }
+      ]
+    }
+  ],
+  "focus": {
+    "image": "assets/photos/close-up-of-a-symmetrical-bright-magenta.jpg",
+    "alt": "Dalia fucsia en primer plano",
+    "stages": [
+      {
+        "id": "depilacion-definitiva",
+        "title": "Depilación definitiva",
+        "text": "Contanos qué zonas te interesan y te pasamos cómo se arma el tratamiento y cuántas sesiones lleva.",
+        "origin": "50% 50%"
+      },
+      {
+        "id": "pilates",
+        "title": "Pilates y kinesiología",
+        "text": "Clases y tratamiento en el mismo lugar, para moverte mejor o volver después de una lesión.",
+        "origin": "38% 42%"
+      },
+      {
+        "id": "medicina-estetica",
+        "title": "Medicina estética",
+        "text": "Consulta con profesionales de la salud antes de empezar cualquier tratamiento de rostro o cuerpo.",
+        "origin": "52% 48%"
+      }
+    ]
+  },
+  "proof": {
+    "phrases": [
+      "excelente trato",
+      "cumplen los turnos",
+      "buenos precios",
+      "buena oferta de productos",
+      "muy buena atención"
+    ],
+    "facts": [
+      "233 reseñas",
+      "182 de cinco estrellas",
+      "14,2 mil seguidores en Instagram"
+    ]
+  },
+  "promos": [],
+  "team": [],
+  "timeOptions": [
+    "Mañana",
+    "Tarde",
+    "Me da igual"
+  ],
+  "photos": {
+    "slot": "assets/photos/gerbera-flower-after-a-rain-from-our.jpg",
+    "heroBand": "assets/photos/a-stunning-dahlia-flower-with-layers-of.jpg",
+    "proof": "assets/photos/a-vibrant-magenta-dahlia-flower-with-layered.jpg",
+    "contact": "assets/photos/orange-gerbera-flower.jpg"
+  },
+  "credits": "Fotos de flores en dominio público (CC0): Bigul Malayi, Manjil Aryal y Raúl Castro Acuña (WordPress Photo Directory) y Juan Carlos Torres V (Wikimedia Commons)."
+}
